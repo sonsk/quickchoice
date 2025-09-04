@@ -1,5 +1,5 @@
 import React from "react";
-import QuickChoice from "./components/Quickchoice";
+import QuickChoice from "./components/QuickChoice";
 import QuickChoiceLayout from "./components/QuickChoiceLayout";
 
 export default function App() {
